@@ -10,17 +10,18 @@ Pobierz repozytorium (**Code → Download ZIP**), rozpakuj cały katalog i otwó
 
 Jeśli wolisz stały adres lokalny, uruchom w katalogu projektu `python -m http.server 8000 --directory dist --bind 127.0.0.1` i otwórz http://127.0.0.1:8000. Nie jest to wymagane do nauki.
 
-## Jak pracować
+## Jak pracować z kartką obok
 
-1. Zacznij od pulpitu albo znajdź temat po nazwie w **Lekcjach**. Każda z 15 lekcji zawiera regułę, przykład z rozwijanym rozwiązaniem i dwa pytania z uzasadnieniami.
-2. Spróbuj rozwiązać przykład na kartce przed odsłonięciem kroków. Po dwóch poprawnych odpowiedziach wybierz **Ukończ lekcję**.
-3. W zakładce **Kolokwium** rozwiąż sześć pytań z różnych lekcji bez podpowiedzi. Po zakończeniu zobaczysz poprawne odpowiedzi, wyjaśnienia i odsyłacze do powtórki. Jest to trening wyboru, nie kopia historycznego arkusza.
-4. Zakładka **Materiały** łączy nazwy 20 źródłowych PDF-ów z lekcjami. [Mapa zakresu](docs/zakres.md) wyjaśnia dobór tematów. Źródłowe PDF-y nie są dołączone do repozytorium.
+1. **Atlas metod:** 15 schematów. Sprawdź cechę rozpoznawczą i pierwszy ruch. Każda metoda ma przykład rozwiązany z komentarzem, zadanie prowadzone i niezależne zadanie na próbę. Wskazówki i klucz odsłaniasz osobno. Po próbie zaznacz „Rozwiązane samodzielnie” lub „Do powtórki”.
+2. **Rozpoznawanie:** 6 par podobnych zapisów bez nazwy działu. Wskaż cechę i pierwszy ruch dla każdego równania, zanim zobaczysz wyjaśnienie.
+3. **Arkusze:** dwa autorskie zestawy po 5 zadań otwartych. Rozwiąż je na papierze, opcjonalnie ze stoperem. Po zakończeniu porównaj swoją pracę z kluczem etapowym. Zaznaczone braki tworzą sesję powtórkową. Aplikacja nie ocenia automatycznie odręcznych obliczeń.
+4. **Eksperymenty w lekcjach:** wybierz węzeł siatki MRS, żeby odnaleźć wiersz macierzy, albo zmień wysokość skoku funkcji, żeby zobaczyć, jak zmienia się współczynnik przy delcie.
+5. **Materiały:** mapa 20 źródłowych PDF-ów i odsyłacze do metod. Zobacz też [analizę zakresu](docs/zakres.md). Pliki źródłowe nie są dołączone do repozytorium.
 
-Postęp jest zapisywany w pamięci lokalnej przeglądarki, bez synchronizacji z GitHubem. Zmiana przeglądarki, adresu lub lokalizacji plików może utworzyć osobny zapis. W trybie prywatnym lub przy zablokowanej pamięci zapis może nie przetrwać zamknięcia okna.
+Postęp, notatki z arkuszy i samoocena zapisują się w pamięci lokalnej przeglądarki, bez synchronizacji z GitHubem. Zmiana przeglądarki, adresu lub lokalizacji plików może utworzyć oddzielny zapis. W trybie prywatnym lub przy zablokowanej pamięci zapis może nie przetrwać zamknięcia okna.
 
-## Rozwój
+## Technicznie
 
-Zwykły HTML, CSS i JavaScript. Dane kursu: `dist/lessons.js`; routing i pulpit: `dist/app.js`; ćwiczenia, trening i mapa źródeł: `dist/learn.js`. Nie ma procesu budowania, zewnętrznych fontów ani analityki.
+Zwykły HTML, CSS i JavaScript. Źródła LaTeX, biblioteka KaTeX 0.16.22 (MIT), jej arkusz stylów i fonty są częścią repozytorium. Renderowanie HTML/MathML nie wymaga internetu. Brak instalacji i etapu budowania.
 
-Testy: `node --test` (Node.js 20+).
+Dane lekcji: `dist/lessons.js`, `dist/worked.js`, `dist/schemes.js`. Testy: `node --test` (Node.js 20+).
