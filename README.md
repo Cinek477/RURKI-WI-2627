@@ -2,11 +2,17 @@
 
 Polskojęzyczna platforma do samodzielnej nauki równań różniczkowych i różnicowych. Działa offline, bez konta, serwera ani instalacji bibliotek.
 
+## Kurs przyspieszony
+
+**[Otwórz kurs](https://cinek477.github.io/RURKI-WI-2627/kurs.html)** albo lokalnie plik `dist/kurs.html`.
+
+19 schematów i 173 zadania, każde rozpisane krok po kroku, ze sprawdzaniem wpisanego wyniku. Do tego 6 dawnych kolokwiów z zegarem. Treść: `dist/kurs-data.js` i `dist/kurs-kroki-*.js`. Testy: `tests/kurs.test.cjs` i `tests/kroki.test.cjs`.
+
 ## Uruchomienie
 
 Pobierz repozytorium (**Code → Download ZIP**), rozpakuj cały katalog i otwórz **dist/index.html** w aktualnej przeglądarce. Można też sklonować projekt:
 
-    git clone https://github.com/Cinek477/rurki-pracownia.git
+    git clone https://github.com/Cinek477/RURKI-WI-2627.git
 
 Jeśli wolisz stały adres lokalny, uruchom w katalogu projektu `python -m http.server 8000 --directory dist --bind 127.0.0.1` i otwórz http://127.0.0.1:8000. Nie jest to wymagane do nauki.
 
